@@ -17,6 +17,9 @@ dependencies:
   get:
   google_fonts: ^6.1.0
   flutter_advanced_switch: ^3.0.1
+  flutter_webrtc: ^0.10.4  # For native WebRTC support
+  http: ^1.2.0              # For the SDP Offer request
+  permission_handler: ^11.3.0  # For microphone permissions
 
 dev_dependencies:
   flutter_test:

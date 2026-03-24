@@ -4,6 +4,7 @@ import 'package:flutter_calculator/controller/calculate_controller.dart';
 import 'package:flutter_calculator/controller/theme_controller.dart';
 import 'package:flutter_calculator/utils/colors.dart';
 import 'package:flutter_calculator/widget/button.dart';
+import 'package:flutter_calculator/screen/gemini_live_screen.dart';
 import 'package:get/get.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -43,6 +44,29 @@ class MainScreen extends StatelessWidget {
         backgroundColor: themeController.isDark
             ? DarkColors.scaffoldBgColor
             : LightColors.scaffoldBgColor,
+        appBar: AppBar(
+          backgroundColor: themeController.isDark
+              ? DarkColors.scaffoldBgColor
+              : LightColors.scaffoldBgColor,
+          elevation: 0,
+          actions: [
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: ElevatedButton.icon(
+                onPressed: () {
+                  Get.to(() => const GeminiLiveScreen());
+                },
+                icon: const Icon(Icons.mic, size: 20),
+                label: const Text("Gemini Live"),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: Colors.deepPurple,
+                  foregroundColor: Colors.white,
+                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                ),
+              ),
+            ),
+          ],
+        ),
         body: Column(
           children: [
             GetBuilder<CalculateController>(builder: (context) {

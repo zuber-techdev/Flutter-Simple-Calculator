@@ -1,0 +1,20 @@
+# Gemini Live WebRTC Proxy Backend Requirements
+# Install with: pip install -r requirements.txt
+
+# Web framework
+aiohttp==3.9.1
+
+# WebRTC support
+aiortc==1.7.0
+
+# Media handling
+av==10.0.0
+
+# Google Generative AI API
+google-generativeai==0.3.1
+
+# Utilities
+python-dotenv==1.0.0
+
+# Optional: For deployment
+gunicorn==21.2.0
